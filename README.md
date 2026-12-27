@@ -35,10 +35,8 @@ AgroPulse vive en tres repositorios, el [firmware](https://github.com/diarpicu20
 
 ## Experiencia
 
-| Dónde | Qué hice | Cuándo |
-|---|---|---|
-| **Gobernación de Nariño** | Pasante de ingeniería. Secador de café, y carcasa, PCB y página web de un sensor de nutrientes del suelo | jul 2025 a oct 2026 |
-| **Pasto Noticias** | Plantillas y fondos animados para redes y para el estudio | desde oct 2026 |
-| **Universidad de Nariño, CECUN** | Monitor de televisión. Edición y cabezote 2026 del programa Chaski | desde jun 2023 |
+- **Gobernación de Nariño**, pasante de ingeniería, de julio de 2025 a octubre de 2026. Hice el secador de café, y la carcasa, la PCB y la página web de un sensor de nutrientes del suelo.
+- **Pasto Noticias**, monitor desde octubre de 2026. Hago plantillas y fondos animados para redes y para el estudio.
+- **Universidad de Nariño, CECUN**, monitor de televisión desde junio de 2023. Edito el programa Chaski e hice su cabezote de 2026.
 
 <p align="center"><sub>Pasto, Colombia · Me dicen <b>Diecu</b>, de Diego y Cuasquen</sub></p>

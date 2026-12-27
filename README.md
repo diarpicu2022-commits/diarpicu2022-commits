@@ -1,55 +1,42 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/encabezado-dark.svg">
-  <img alt="Diego Armando Pinta Cuasquen, Diecu. Ingeniería Electrónica + Ingeniería de Software. Del sensor a la interfaz: sensores, ESP32, comunicación, backend y frontend." src="assets/encabezado-light.svg" width="100%">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portada-movil-oscuro.svg"><source media="(max-width: 600px)" srcset="assets/portada-movil-claro.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscuro.svg"><img src="assets/portada-claro.svg" width="100%" alt="Del sensor a la interfaz. Diego Armando Pinta Cuasquen, Ingeniería Electrónica e Ingeniería de Software. Un ESP32 conectado a la app y al reloj de SISCAN, que marcan 10,6 % de humedad del grano."></picture>
 
-Estudio **Ingeniería Electrónica** e **Ingeniería de Software**, y me interesa justo donde las dos se cruzan:
-sistemas completos que empiezan en un sensor o un microcontrolador y terminan en una interfaz donde los datos se ven y se controlan.
+<p align="center">
+<a href="https://mi-portafolio-beta-kohl.vercel.app"><img src="assets/boton-portafolio.webp" height="44" width="183" alt="Ver portafolio"></a>
+<a href="https://mi-portafolio-beta-kohl.vercel.app/cv-diego-armando-pinta-cuasquen.pdf"><img src="assets/boton-cv.webp" height="44" width="183" alt="Descargar CV en PDF"></a>
+<a href="https://www.linkedin.com/in/diego-armando-pinta-cuasquen-a1b908390/"><img src="assets/boton-linkedin.webp" height="44" width="139" alt="LinkedIn"></a>
+</p>
 
-No me basta con que el código compile. Me importa que el resultado resuelva un problema real, automatice un proceso
-o le haga la vida más fácil a alguien.
+Estudio **Ingeniería Electrónica** en la Universidad de Nariño e **Ingeniería de Software** en la UCC. Construyo sistemas completos, desde el sensor que mide hasta la pantalla donde alguien toma una decisión.
 
-## Proyectos
+## Lo que construí para mi trabajo de grado
 
-| Proyecto | Qué es | Con qué |
-|---|---|---|
-| **AgroPulse** · [firmware](https://github.com/diarpicu2022-commits/firmware-AgroPulse) · [backend](https://github.com/diarpicu2022-commits/backend-AgroPulse) · [frontend](https://github.com/diarpicu2022-commits/frontend-AgroPulse) | Monitoreo de invernaderos de punta a punta: el nodo lee temperatura, humedad y suelo, y acciona bomba, ventilador, calefactor y puerta. | ESP32, C++, PlatformIO, Wokwi · Java 17, Spring Boot, Supabase, Docker · React, TypeScript, Tailwind, Recharts |
-| **Secado autónomo de café** · *investigación* | Sistema híbrido solar-eléctrico para secar café pergamino en Nariño: temperatura y humedad medidas, calor y ventilación controlados por un ESP32. | ESP32, sensores, actuadores, control automático |
-| [**Harmonia**](https://github.com/diarpicu2022-commits/Harmonia) | Reproductor de música inteligente con IA. | Express, TypeScript, MongoDB, Redis, Groq, OAuth · React, Vite |
-| [**EcoVolt**](https://github.com/diarpicu2022-commits/EcoVolt) | Monitoreo y análisis de energía solar. | Python, FastAPI |
-| [**SETPasto+**](https://github.com/diarpicu2022-commits/Taller-Contenido--voz-y-internacionalizacion) | Rediseño del portal del transporte público de Pasto, con auditoría de contenido y voz, y en cuatro idiomas. | Node, Express, EJS, Tailwind |
-| [**Ecos de la Tierra**](https://github.com/diarpicu2022-commits/ecos-de-la-tierra) | RPG 2D por turnos en pixel art, sobre conciencia ambiental. | Godot 4, GDScript |
-| [**Tower Defense**](https://github.com/diarpicu2022-commits/TowerDefenseDecorator) | Juego que aplica el patrón Decorator para mejorar torres en tiempo real. | Java |
-| [**Proxy IA**](https://github.com/diarpicu2022-commits/proxy-ai-backend) | Proxy de generación con IA, con cuotas por plan y límite de peticiones. | Spring Boot · React |
+<a href="https://github.com/diarpicu2022-commits/siscan-movil"><picture><source media="(max-width: 600px)" srcset="assets/siscan-movil.webp"><img src="assets/siscan.webp" width="100%" alt="SISCAN, secador solar-eléctrico de café con control por ESP32, app Android y reloj. En el ensayo piloto secó un 12 % más rápido que al aire libre, con 221 horas de prueba y cerca de 139.800 lecturas de sensores."></picture></a>
 
-También trabajo en dos apps Android nativas, en Kotlin y Jetpack Compose, que por ahora están en desarrollo.
-Y varios talleres de patrones de diseño (Builder, Factory, Adapter, Decorator, Facade…) y de estructuras de datos.
+El café pergamino pierde calidad si se seca de más o de menos, y casi siempre se controla a ojo. Diseñé el secador, el control y la app durante mi pasantía en el Centro de Innovación Social de Nariño. Las cifras son del ensayo piloto con 2 lotes pareados. Lo sustenté en noviembre de 2026.
 
-## Con qué construyo
+[Ver el código de la app](https://github.com/diarpicu2022-commits/siscan-movil) · [Descargar el APK](https://github.com/diarpicu2022-commits/siscan-movil/releases) · [Leer el caso completo](https://mi-portafolio-beta-kohl.vercel.app/proyectos/siscan)
 
-| | |
-|---|---|
-| **Electrónica** | ESP32 · Arduino · GPIO, ADC, DAC, PWM, I²C · pantallas OLED · sensores y actuadores |
-| **Ingeniería** | MATLAB · Simulink · control automático · modelamiento y simulación |
-| **Lenguajes** | C/C++ · Java · TypeScript · JavaScript · Python · Kotlin · GDScript |
-| **Backend** | Spring Boot · NestJS · Express · FastAPI |
-| **Frontend** | React · Next.js · Vite · Tailwind CSS · Bootstrap |
-| **Datos** | PostgreSQL (Supabase) · MongoDB · Redis · SQLite |
-| **Despliegue** | Docker · Render · Vercel · Git y GitHub |
+## Más proyectos
 
-## Cómo trabajo
+<p align="center">
+<a href="https://github.com/diarpicu2022-commits/agenda-android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/campuswatch-oscuro.webp"><img src="assets/campuswatch-claro.webp" width="415" alt="CampusWatch. Agenda Android y reloj que avisa a qué hora salir para llegar a clase o al turno. Kotlin, Compose y Wear OS."></picture></a>
+<a href="https://github.com/diarpicu2022-commits/ecos-de-la-tierra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecos-oscuro.webp"><img src="assets/ecos-claro.webp" width="415" alt="Ecos de la Tierra. RPG en pixel art donde al monstruo se le gana atacando la causa del daño ambiental. Godot 4."></picture></a>
+<a href="https://github.com/diarpicu2022-commits/backend-AgroPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agropulse-oscuro.webp"><img src="assets/agropulse-claro.webp" width="415" alt="AgroPulse. Invernadero con ESP32, API en Spring Boot y panel en React."></picture></a>
+<a href="https://mi-portafolio-beta-kohl.vercel.app/proyectos/notascan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/notascan-oscuro.webp"><img src="assets/notascan-claro.webp" width="415" alt="NotaScan. La IA lee la nota escrita a mano, el docente la verifica y queda guardada. Tauri y React."></picture></a>
+<a href="https://github.com/diarpicu2022-commits/Taller-Contenido--voz-y-internacionalizacion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/setpasto-oscuro.webp"><img src="assets/setpasto-claro.webp" width="415" alt="SETPasto+. Rediseño del portal de buses de Pasto, en cuatro idiomas. Express y Tailwind."></picture></a>
+<a href="https://github.com/diarpicu2022-commits/EcoVolt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecovolt-oscuro.webp"><img src="assets/ecovolt-claro.webp" width="415" alt="EcoVolt. Paneles y baterías solares, con producción, carga y alertas. Python y FastAPI."></picture></a>
+</p>
 
-- **Primero el problema.** Qué variables se pueden medir, qué decisiones se pueden automatizar y cómo se ve el resultado.
-- **Medido, no a ojo.** Si algo se puede comprobar, lo compruebo ejecutando algo: pruebas, mediciones, simulación.
-- **Hardware y software como un solo sistema.** Cada parte tiene un propósito, del sensor a la interfaz.
-- **Aprender haciendo.** Probar, equivocarme, entender el error y volver a probar. AgroPulse pasó por varias versiones antes de su forma final.
-- **Interfaces con criterio.** Jerarquía clara, buen contraste, modo claro y oscuro, y nada que parezca sacado de una plantilla.
+AgroPulse vive en tres repositorios, el [firmware](https://github.com/diarpicu2022-commits/firmware-AgroPulse), el [backend](https://github.com/diarpicu2022-commits/backend-AgroPulse) y el [frontend](https://github.com/diarpicu2022-commits/frontend-AgroPulse). También hice [HidroMon](https://github.com/diarpicu2022-commits/hidromon) con NestJS, el reproductor [Harmonia](https://github.com/diarpicu2022-commits/Harmonia), un [proxy de IA](https://github.com/diarpicu2022-commits/proxy-ai-backend) con cuotas por plan y un [Tower Defense](https://github.com/diarpicu2022-commits/TowerDefenseDecorator) para practicar el patrón Decorator.
 
-## Ahora mismo
+## Con qué trabajo
 
-Trabajando en el sistema de secado de café, llevando mis apps Android al teléfono y aprendiendo más de arquitectura de software,
-NestJS, control automático e integración hardware/software.
+<picture><source media="(max-width: 600px)" srcset="assets/oficio-movil.webp"><img src="assets/oficio.webp" width="100%" alt="Electrónica: ESP32 y Arduino, sensores, relés y OLED, I²C, ADC y PWM, PCB e impresión 3D, MATLAB y Simulink, control automático. Software: Java y Spring Boot, TypeScript, React y Next.js, Kotlin, Compose y Wear OS, Flutter y Dart, Python y FastAPI, PostgreSQL y Docker."></picture>
 
----
+## Experiencia
 
-<sub>Diego Armando Pinta Cuasquen · también me encuentras como <b>Diecu</b> (Diego + Cuasquen).</sub>
+- **Gobernación de Nariño**, pasante de ingeniería, de julio de 2025 a octubre de 2026. Hice el secador de café, y la carcasa, la PCB y la página web de un sensor de nutrientes del suelo.
+- **Pasto Noticias**, monitor desde octubre de 2026. Hago plantillas y fondos animados para redes y para el estudio.
+- **Universidad de Nariño, CECUN**, monitor de televisión desde junio de 2023. Edito el programa Chaski e hice su cabezote de 2026.
+
+<p align="center"><sub>Pasto, Colombia · Me dicen <b>Diecu</b>, de Diego y Cuasquen</sub></p>
